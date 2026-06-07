@@ -11,3 +11,14 @@ def test_subtract():
 def test_multiply():
     assert multiply(3, 4) == 12
     assert multiply(-2, 3) == -6
+
+def test_divide():
+    assert divide(10, 2) == 5
+    assert divide(7, 2) == 3.5
+
+def test_divide_by_zero():
+    try:
+        divide(1, 0)
+        assert False, "Expected ValueError"
+    except ValueError:
+        pass
