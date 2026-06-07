@@ -9,7 +9,7 @@ A simple calculator in Python.
 - Multiplication
 - Division
 
-## Instalation
+## Installation
 
 No installation required. Just run with Python 3.
 
@@ -19,7 +19,7 @@ No installation required. Just run with Python 3.
 python calculator.py
 ```
 
-## Runing Tests
+## Running Tests
 
 ```bash
 python test_calculator.py
